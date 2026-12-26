@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://et6666660-eng.github.io/tenon-w32-xm-m6-m10-export-crating/sitemap.xml
